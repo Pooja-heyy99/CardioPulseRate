@@ -43,18 +43,12 @@ flowchart LR
 ## Code Files ❤️
 
 ### 1) Firmware
-
-- [firmware/heart_rate_sensor.ino](firmware/heart_rate_sensor.ino)
 - Samples pulse values, estimates BPM, smooths noisy readings, and publishes JSON payloads to MQTT ❤️
 
 ### 2) Raspberry Pi Gateway
-
-- [edge_gateway/mqtt_to_dashboard.py](edge_gateway/mqtt_to_dashboard.py)
 - Subscribes to heart-rate messages, fits Isolation Forest on rolling data, and prints anomaly alerts 💓
 
 ### 3) Embedded C Anomaly Helper
-
-- [edge_gateway/embedded_c_anomaly.c](edge_gateway/embedded_c_anomaly.c)
 - Lightweight rolling-window z-score anomaly helper for low-resource edge logic ❤️‍🔥
 
 ## Placeholder Images to Upload Later ❤️🖼️
@@ -83,12 +77,7 @@ python edge_gateway/mqtt_to_dashboard.py
 - Set WiFi and MQTT broker credentials
 - Upload to your board ❤️
 
-## Notes ❤️
 
-- The README uses image links as placeholders so you can upload the actual diagrams later.
-- The code is organized to be easy to extend with alerting, cloud storage, and mobile dashboards.
-- For production use, add TLS, sensor calibration, retries, and persistent buffering.
-
-## Resume-Ready Line ❤️
+##❤️
 
 Built a real-time heart rate monitoring IoT system using Arduino, Raspberry Pi, MQTT, Embedded C, and anomaly detection, maintaining <2% BPM error across 30 sessions and 24-hour continuous operation with zero data loss goals. ❤️❤️❤️
